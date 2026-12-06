@@ -1,4 +1,4 @@
-# COP31 Smart Waste Valorization System
+# COP31
 
 **Multi-criteria waste-to-school matching**
 Quasar Team · COP31 project
